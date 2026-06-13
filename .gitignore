@@ -1,0 +1,35 @@
+# Jekyll build output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+_asset_bundler_cache/
+
+# Ruby
+*.gem
+.bundle/
+Gemfile.lock
+vendor/
+
+# Node.js
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Vim
+*~
+*.sw[p_]
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
